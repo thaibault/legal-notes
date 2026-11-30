@@ -22,6 +22,8 @@ Project status
 
 [![build push package](https://img.shields.io/github/actions/workflow/status/thaibault/legal-notes/build-package-and-push.yaml?label=build%20push%20package&style=for-the-badge)](https://github.com/thaibault/legal-notes/actions/workflows/build-package-and-push.yaml)
 
+[![Open in GitHub Codespaces](https://img.shields.io/badge/Open_in-GitHub_Codespaces-24292f?style=for-the-badge&logo=github)](https://codespaces.new/thaibault/legal-notes)
+
 <!--|deDE:Einsatzmöglichkeiten-->
 <!--|frFR:Cas d'utilisation-->
 Use case
