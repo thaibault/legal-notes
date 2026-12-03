@@ -29,7 +29,7 @@
     "test": "yarn build && cat index.compiled.html"
   },
   "devDependencies": {
-    "html-minifier": "^5.4.1",
+    "html-minifier": "^5.5.1",
     "rimraf": "^6.1.4"
   },
   "engines": {
